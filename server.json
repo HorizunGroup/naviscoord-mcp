@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.HorizunGroup/naviscoord-mcp",
   "title": "NavisCoord",
-  "description": "Autodesk Navisworks coordination: clash triage, root causes, work plans and reports",
-  "version": "1.1.1",
+  "description": "Navisworks Manage 2024-2026 clash coordination. Open source, frozen at 1.1.2; see NavisCoord Pro",
+  "version": "1.1.2",
   "websiteUrl": "https://github.com/HorizunGroup/naviscoord-mcp",
   "repository": {
     "url": "https://github.com/HorizunGroup/naviscoord-mcp",
@@ -13,8 +13,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/HorizunGroup/naviscoord-mcp/releases/download/v1.1.1/naviscoord-1.1.1-win-x64.mcpb",
-      "fileSha256": "91fe62684474a72461e88b58ba62c05d39225fc98587f1d383913e4d658819f1",
+      "identifier": "https://github.com/HorizunGroup/naviscoord-mcp/releases/download/v1.1.2/naviscoord-1.1.2-win-x64.mcpb",
+      "fileSha256": "0d4d4cc0b3a22720766d4003c3479f57e7a80fd0a2bdf7222bda4607cffa5add",
       "transport": {
         "type": "stdio"
       }

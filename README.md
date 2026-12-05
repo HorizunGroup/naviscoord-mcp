@@ -15,7 +15,11 @@
 
 [**Get started**](docs/INSTALL.md) · [Release evidence](docs/RELEASE-1.0-VERIFICATION.md) · [Report a problem](https://github.com/HorizunGroup/naviscoord-mcp/issues)
 
-**1.1.1 is public:** [stable download](https://github.com/HorizunGroup/naviscoord-mcp/releases/tag/v1.1.1) · [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.HorizunGroup%2Fnaviscoord-mcp/versions/1.1.1).
+> **This open-source edition is frozen at 1.1.2.** It no longer receives new features or new Navisworks versions.
+> Development continues in **NavisCoord Pro** (1.6.1 as of December 2026: Navisworks Manage 2024–2027, 95 tools),
+> available with Horizun Suite on the Horizun Hub Pro plan: [horizunhub.com/apps/naviscoord-pro](https://horizunhub.com/apps/naviscoord-pro/).
+>
+> NavisCoord 1.1.2 stays here under the MIT licence: [download 1.1.2](https://github.com/HorizunGroup/naviscoord-mcp/releases/tag/v1.1.2) · [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.HorizunGroup%2Fnaviscoord-mcp/versions/latest).
 
 ![From clashes to coordination decisions](docs/assets/naviscoord-flow.svg)
 
@@ -48,13 +52,15 @@ NavisCoord pairs a native Navisworks add-in with an open-source MCP server. The 
 
 All four connect to the local workstation. ChatGPT Desktop uses a local plugin; **OpenAI Platform, a tunnel and a runtime API key are not part of this installation.** See [OpenAI’s desktop-plugin documentation](https://learn.chatgpt.com/docs/enterprise/plugin-management).
 
-### Install the two pieces
+### Install in three steps
 
 1. **Navisworks add-in:** close Navisworks and run [`Install-NavisCoord.ps1`](Install-NavisCoord.ps1). It detects your installed version, verifies the release checksums and backs up managed files.
 2. **Your AI client:** install the desktop package or `.mcpb` from [Releases](https://github.com/HorizunGroup/naviscoord-mcp/releases/latest). Follow the [client-specific instructions](docs/INSTALL.md).
 3. Open Navisworks Manage, load your federation and ask: **“Check NavisCoord, identify the active document and analyze its clashes.”**
 
 Windows and a licensed **Autodesk Navisworks Manage 2024, 2025 or 2026** are required for live coordination. The standalone analysis engine can also process saved exports without Navisworks.
+
+**Navisworks Freedom does not work:** it is a viewer with no add-in API and no Clash Detective, so the installer refuses it. Navisworks Simulate is not supported either: it has no Clash Detective. Navisworks 2027 is supported only in NavisCoord Pro.
 
 ## Built to make the evidence inspectable
 
@@ -73,9 +79,15 @@ Load a company profile to control disciplines, category/file mappings, tolerance
 
 NavisCoord produces evidence and proposed coordination actions. Engineering approval and edits in the authoring application remain with the project team. Handoff files carry the IDs needed to continue with tools such as [Horizun Revit MCP](https://github.com/HorizunGroup/horizun-revit-mcp) and [Horizun PBI MCP](https://github.com/HorizunGroup/horizun-pbi-mcp).
 
-## Privacy Policy
+## Security and privacy
 
-NavisCoord does not upload the complete model or send telemetry to a Horizun service. Requested tool outputs can include model names, element properties, coordinates and images; your AI client receives those outputs. [Read the privacy policy](docs/PRIVACY.md) and [security model](docs/SECURITY-MODEL.md).
+- **No telemetry.** No analytics, no account, no licence server and no phone-home check. NavisCoord does not upload the model to a Horizun service.
+- **Loopback only.** The server reaches the add-in at `127.0.0.1` on ports 8781–8788 with a per-session token. The add-in rejects any request that does not arrive on loopback.
+- **What your AI client sees.** Tool outputs can include model names, element properties, coordinates and images. Your AI client receives them and passes them to its model provider under that provider's policy.
+- **Writes are rehearsed.** Tools that change the document check its fingerprint and, where they offer `dry_run`, show the preview first.
+- **Signed binaries** from 1.1.2 onwards, with HORIZUN GROUP S.A.S.'s code-signing certificate.
+
+[Privacy policy](docs/PRIVACY.md) · [Security model](docs/SECURITY-MODEL.md) · [Report a vulnerability](SECURITY.md)
 
 ## Build and contribute
 
