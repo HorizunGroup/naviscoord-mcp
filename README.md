@@ -52,7 +52,7 @@ NavisCoord pairs a native Navisworks add-in with an open-source MCP server. The 
 
 All four connect to the local workstation. ChatGPT Desktop uses a local plugin; **OpenAI Platform, a tunnel and a runtime API key are not part of this installation.** See [OpenAI’s desktop-plugin documentation](https://learn.chatgpt.com/docs/enterprise/plugin-management).
 
-### Install the two pieces
+### Install in three steps
 
 1. **Navisworks add-in:** close Navisworks and run [`Install-NavisCoord.ps1`](Install-NavisCoord.ps1). It detects your installed version, verifies the release checksums and backs up managed files.
 2. **Your AI client:** install the desktop package or `.mcpb` from [Releases](https://github.com/HorizunGroup/naviscoord-mcp/releases/latest). Follow the [client-specific instructions](docs/INSTALL.md).
