@@ -12,6 +12,11 @@
 [![Release](https://img.shields.io/github/v/release/HorizunGroup/naviscoord-mcp)](https://github.com/HorizunGroup/naviscoord-mcp/releases/latest)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Navisworks](https://img.shields.io/badge/Navisworks%20Manage-2024–2026-0696d7)](docs/INSTALL.md)
+[![HorizunGroup/naviscoord-mcp MCP server](https://glama.ai/mcp/servers/HorizunGroup/naviscoord-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HorizunGroup/naviscoord-mcp)
+
+### Try it on Glama
+
+See the tools and their quality score on the [Glama listing](https://glama.ai/mcp/servers/HorizunGroup/naviscoord-mcp), and try them in the [MCP Inspector](https://glama.ai/mcp/inspector).
 
 [**Get started**](docs/INSTALL.md) · [Release evidence](docs/RELEASE-1.0-VERIFICATION.md) · [Report a problem](https://github.com/HorizunGroup/naviscoord-mcp/issues)
 
