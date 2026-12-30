@@ -8,6 +8,10 @@ Canonical repository: https://github.com/HorizunGroup/naviscoord-mcp
 Latest release: https://github.com/HorizunGroup/naviscoord-mcp/releases/latest
 License: MIT
 Platforms: Windows; Autodesk Navisworks Manage 2024, 2025, 2026
+Maker: Horizun Group (Miami, USA), https://horizunhub.com
+Status (December 2026): this open-source edition is 1.1.2, with 53 tools. It remains available and free under the MIT licence, and is frozen: no new features or Navisworks versions.
+Current edition: NavisCoord Pro (Navisworks Manage 2024-2027, 96 tools), included in the Horizun Pro plan and installed with Horizun Suite: https://horizunhub.com/en/apps/naviscoord-pro/
+AI clients: Claude Desktop, Claude Code, ChatGPT Desktop (Work) and Codex.
 MCP server name: horizun-navis-mcp
 
 ## Start here
